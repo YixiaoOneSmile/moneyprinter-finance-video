@@ -1,0 +1,6 @@
+interface:
+  display_name: "MoneyPrinter Finance Video"
+  short_description: "Branded finance videos with MoneyPrinterTurbo"
+  default_prompt: "Use $moneyprinter-finance-video to create a 16:9 finance explainer video from this topic."
+policy:
+  allow_implicit_invocation: true
